@@ -1,0 +1,301 @@
+ad_id,campaign_id,platform,ad_name,audience_age,audience_gender,region,country,content_promoted
+1,1,meta,META Ad 1 - Story,25-34,Female,Melbourne,Australia,story
+2,1,meta,META Ad 2 - Photo,18-24,Female,Kolkata,India,photo
+3,1,meta,META Ad 3 - Story,45-54,Male,London,United Kingdom,story
+4,1,meta,META Ad 4 - Carousel,35-44,Male,Vancouver,Canada,carousel
+5,1,meta,META Ad 5 - Photo,18-24,Male,Osaka,Japan,photo
+6,1,meta,META Ad 6 - Photo,35-44,Female,Faisalabad,Pakistan,photo
+7,1,meta,META Ad 7 - Carousel,25-34,Female,Frankfurt,Germany,carousel
+8,1,meta,META Ad 8 - Carousel,35-44,Male,Paris,France,carousel
+9,1,meta,META Ad 9 - Carousel,55+,Female,Vancouver,Canada,carousel
+10,1,meta,META Ad 10 - Carousel,55+,Male,Madrid,Spain,carousel
+11,2,meta,META Ad 11 - Story,35-44,Male,Kyoto,Japan,story
+12,2,meta,META Ad 12 - Photo,45-54,Male,Toronto,Canada,photo
+13,2,meta,META Ad 13 - Story,55+,Male,Islamabad,Pakistan,story
+14,2,meta,META Ad 14 - Photo,25-34,Male,Delhi,India,photo
+15,2,meta,META Ad 15 - Reels,35-44,Female,Houston,United States,reels
+16,2,meta,META Ad 16 - Carousel,55+,Female,All Regions,France,carousel
+17,2,meta,META Ad 17 - Story,45-54,Male,Naples,Italy,story
+18,2,meta,META Ad 18 - Story,45-54,Female,Marseille,France,story
+19,2,meta,META Ad 19 - Story,35-44,Female,Madrid,Spain,story
+20,2,meta,META Ad 20 - Carousel,35-44,Male,Marseille,France,carousel
+21,3,meta,META Ad 21 - Carousel,35-44,Female,Montreal,Canada,carousel
+22,3,meta,META Ad 22 - Carousel,25-34,Male,Tokyo,Japan,carousel
+23,3,meta,META Ad 23 - Story,35-44,Male,Barcelona,Spain,story
+24,3,meta,META Ad 24 - Photo,55+,Female,Mumbai,India,photo
+25,3,meta,META Ad 25 - Story,18-24,Female,All Regions,France,story
+26,3,meta,META Ad 26 - Story,all,Female,Munich,Germany,story
+27,3,meta,META Ad 27 - Reels,all,Male,Kyoto,Japan,reels
+28,3,meta,META Ad 28 - Story,25-34,Female,London,United Kingdom,story
+29,3,meta,META Ad 29 - Carousel,45-54,Male,Tokyo,Japan,carousel
+30,3,meta,META Ad 30 - Reels,55+,Female,Toronto,Canada,reels
+31,4,google,GOOGLE Ad 31 - Display,45-54,Female,Chicago,United States,display
+32,4,google,GOOGLE Ad 32 - Video,25-34,Male,Islamabad,Pakistan,video
+33,4,google,GOOGLE Ad 33 - Shopping,18-24,Male,All Regions,Italy,shopping
+34,4,google,GOOGLE Ad 34 - Search,55+,Female,Birmingham,United Kingdom,search
+35,4,google,GOOGLE Ad 35 - Search,55+,Male,Frankfurt,Germany,search
+36,4,google,GOOGLE Ad 36 - Video,18-24,Female,Barcelona,Spain,video
+37,4,google,GOOGLE Ad 37 - Search,18-24,Female,Valencia,Spain,search
+38,4,google,GOOGLE Ad 38 - Search,all,Male,Sydney,Australia,search
+39,4,google,GOOGLE Ad 39 - Video,18-24,Male,Munich,Germany,video
+40,4,google,GOOGLE Ad 40 - Video,55+,Male,Valencia,Spain,video
+41,5,google,GOOGLE Ad 41 - Video,all,Female,All Regions,United States,video
+42,5,google,GOOGLE Ad 42 - Search,18-24,Female,Montreal,Canada,search
+43,5,google,GOOGLE Ad 43 - Shopping,25-34,Male,Houston,United States,shopping
+44,5,google,GOOGLE Ad 44 - Display,55+,Female,All Regions,France,display
+45,5,google,GOOGLE Ad 45 - Shopping,all,Male,All Regions,United Kingdom,shopping
+46,5,google,GOOGLE Ad 46 - Search,55+,Male,Valencia,Spain,search
+47,5,google,GOOGLE Ad 47 - Shopping,all,Male,Birmingham,United Kingdom,shopping
+48,5,google,GOOGLE Ad 48 - Shopping,25-34,Female,Naples,Italy,shopping
+49,5,google,GOOGLE Ad 49 - Search,all,Female,Sydney,Australia,search
+50,5,google,GOOGLE Ad 50 - Display,45-54,Male,Mumbai,India,display
+51,6,meta,META Ad 51 - Carousel,all,Female,Rome,Italy,carousel
+52,6,meta,META Ad 52 - Carousel,25-34,Female,London,United Kingdom,carousel
+53,6,meta,META Ad 53 - Carousel,35-44,Male,Vancouver,Canada,carousel
+54,6,meta,META Ad 54 - Story,25-34,Female,London,United Kingdom,story
+55,6,meta,META Ad 55 - Carousel,35-44,Female,Rome,Italy,carousel
+56,6,meta,META Ad 56 - Story,25-34,Male,Vancouver,Canada,story
+57,6,meta,META Ad 57 - Story,35-44,Female,Perth,Australia,story
+58,6,meta,META Ad 58 - Story,all,Female,All Regions,Germany,story
+59,6,meta,META Ad 59 - Reels,18-24,Female,Perth,Australia,reels
+60,6,meta,META Ad 60 - Photo,55+,Male,Bangalore,India,photo
+61,7,meta,META Ad 61 - Photo,55+,Female,Bangalore,India,photo
+62,7,meta,META Ad 62 - Carousel,35-44,Female,Valencia,Spain,carousel
+63,7,meta,META Ad 63 - Reels,45-54,Female,Marseille,France,reels
+64,7,meta,META Ad 64 - Story,25-34,Male,Berlin,Germany,story
+65,7,meta,META Ad 65 - Story,all,Female,Mumbai,India,story
+66,7,meta,META Ad 66 - Reels,18-24,Male,Marseille,France,reels
+67,7,meta,META Ad 67 - Carousel,18-24,Male,Manchester,United Kingdom,carousel
+68,7,meta,META Ad 68 - Story,45-54,Female,Manchester,United Kingdom,story
+69,7,meta,META Ad 69 - Carousel,35-44,Male,Perth,Australia,carousel
+70,7,meta,META Ad 70 - Story,55+,Female,Vancouver,Canada,story
+71,8,meta,META Ad 71 - Photo,all,Male,Manchester,United Kingdom,photo
+72,8,meta,META Ad 72 - Reels,35-44,Female,Kolkata,India,reels
+73,8,meta,META Ad 73 - Photo,all,Male,Naples,Italy,photo
+74,8,meta,META Ad 74 - Reels,25-34,Female,Lyon,France,reels
+75,8,meta,META Ad 75 - Photo,25-34,Male,Rome,Italy,photo
+76,8,meta,META Ad 76 - Carousel,45-54,Male,Lyon,France,carousel
+77,8,meta,META Ad 77 - Story,all,Female,Perth,Australia,story
+78,8,meta,META Ad 78 - Story,25-34,Female,Sydney,Australia,story
+79,8,meta,META Ad 79 - Carousel,55+,Male,Lahore,Pakistan,carousel
+80,8,meta,META Ad 80 - Story,55+,Male,Barcelona,Spain,story
+81,9,meta,META Ad 81 - Carousel,18-24,Female,Tokyo,Japan,carousel
+82,9,meta,META Ad 82 - Story,18-24,Male,All Regions,Australia,story
+83,9,meta,META Ad 83 - Photo,25-34,Male,Valencia,Spain,photo
+84,9,meta,META Ad 84 - Photo,55+,Female,Birmingham,United Kingdom,photo
+85,9,meta,META Ad 85 - Photo,35-44,Female,Munich,Germany,photo
+86,9,meta,META Ad 86 - Story,25-34,Male,London,United Kingdom,story
+87,9,meta,META Ad 87 - Photo,18-24,Male,Kolkata,India,photo
+88,9,meta,META Ad 88 - Reels,55+,Male,All Regions,Pakistan,reels
+89,9,meta,META Ad 89 - Photo,25-34,Male,Milan,Italy,photo
+90,9,meta,META Ad 90 - Photo,all,Male,All Regions,Italy,photo
+91,10,google,GOOGLE Ad 91 - Search,25-34,Female,All Regions,Pakistan,search
+92,10,google,GOOGLE Ad 92 - Display,all,Female,Marseille,France,display
+93,10,google,GOOGLE Ad 93 - Shopping,35-44,Female,Toronto,Canada,shopping
+94,10,google,GOOGLE Ad 94 - Shopping,55+,Female,Rome,Italy,shopping
+95,10,google,GOOGLE Ad 95 - Search,35-44,Female,Milan,Italy,search
+96,10,google,GOOGLE Ad 96 - Display,25-34,Male,Madrid,Spain,display
+97,10,google,GOOGLE Ad 97 - Shopping,45-54,Male,Mumbai,India,shopping
+98,10,google,GOOGLE Ad 98 - Video,25-34,Male,Valencia,Spain,video
+99,10,google,GOOGLE Ad 99 - Shopping,18-24,Female,Frankfurt,Germany,shopping
+100,10,google,GOOGLE Ad 100 - Video,45-54,Male,Manchester,United Kingdom,video
+101,11,google,GOOGLE Ad 101 - Search,all,Male,All Regions,Germany,search
+102,11,google,GOOGLE Ad 102 - Display,45-54,Female,Berlin,Germany,display
+103,11,google,GOOGLE Ad 103 - Search,35-44,Female,Faisalabad,Pakistan,search
+104,11,google,GOOGLE Ad 104 - Display,45-54,Male,Berlin,Germany,display
+105,11,google,GOOGLE Ad 105 - Shopping,55+,Female,Berlin,Germany,shopping
+106,11,google,GOOGLE Ad 106 - Display,35-44,Male,New York,United States,display
+107,11,google,GOOGLE Ad 107 - Video,35-44,Male,All Regions,Italy,video
+108,11,google,GOOGLE Ad 108 - Video,all,Female,Paris,France,video
+109,11,google,GOOGLE Ad 109 - Video,all,Male,Madrid,Spain,video
+110,11,google,GOOGLE Ad 110 - Shopping,all,Female,Montreal,Canada,shopping
+111,12,meta,META Ad 111 - Photo,35-44,Male,All Regions,Pakistan,photo
+112,12,meta,META Ad 112 - Photo,35-44,Male,Lahore,Pakistan,photo
+113,12,meta,META Ad 113 - Photo,55+,Female,All Regions,United States,photo
+114,12,meta,META Ad 114 - Carousel,18-24,Male,Milan,Italy,carousel
+115,12,meta,META Ad 115 - Story,25-34,Male,Houston,United States,story
+116,12,meta,META Ad 116 - Photo,35-44,Female,Berlin,Germany,photo
+117,12,meta,META Ad 117 - Story,25-34,Male,All Regions,France,story
+118,12,meta,META Ad 118 - Reels,25-34,Female,Munich,Germany,reels
+119,12,meta,META Ad 119 - Story,55+,Female,Berlin,Germany,story
+120,12,meta,META Ad 120 - Reels,25-34,Female,Perth,Australia,reels
+121,13,meta,META Ad 121 - Carousel,45-54,Female,Manchester,United Kingdom,carousel
+122,13,meta,META Ad 122 - Reels,45-54,Female,Paris,France,reels
+123,13,meta,META Ad 123 - Photo,18-24,Male,Munich,Germany,photo
+124,13,meta,META Ad 124 - Story,55+,Male,Faisalabad,Pakistan,story
+125,13,meta,META Ad 125 - Story,25-34,Female,Montreal,Canada,story
+126,13,meta,META Ad 126 - Story,all,Female,Karachi,Pakistan,story
+127,13,meta,META Ad 127 - Photo,35-44,Female,New York,United States,photo
+128,13,meta,META Ad 128 - Carousel,45-54,Female,Brisbane,Australia,carousel
+129,13,meta,META Ad 129 - Carousel,35-44,Female,Marseille,France,carousel
+130,13,meta,META Ad 130 - Story,25-34,Female,Delhi,India,story
+131,14,meta,META Ad 131 - Photo,35-44,Female,Valencia,Spain,photo
+132,14,meta,META Ad 132 - Carousel,45-54,Female,All Regions,United States,carousel
+133,14,meta,META Ad 133 - Story,35-44,Male,Brisbane,Australia,story
+134,14,meta,META Ad 134 - Carousel,18-24,Female,Islamabad,Pakistan,carousel
+135,14,meta,META Ad 135 - Carousel,all,Female,Brisbane,Australia,carousel
+136,14,meta,META Ad 136 - Reels,35-44,Female,Kyoto,Japan,reels
+137,14,meta,META Ad 137 - Carousel,18-24,Male,Brisbane,Australia,carousel
+138,14,meta,META Ad 138 - Photo,all,Female,Toronto,Canada,photo
+139,14,meta,META Ad 139 - Carousel,25-34,Female,Valencia,Spain,carousel
+140,14,meta,META Ad 140 - Photo,25-34,Male,Manchester,United Kingdom,photo
+141,15,meta,META Ad 141 - Reels,35-44,Male,Perth,Australia,reels
+142,15,meta,META Ad 142 - Photo,18-24,Female,Berlin,Germany,photo
+143,15,meta,META Ad 143 - Story,55+,Female,Paris,France,story
+144,15,meta,META Ad 144 - Story,25-34,Female,Berlin,Germany,story
+145,15,meta,META Ad 145 - Story,25-34,Female,Madrid,Spain,story
+146,15,meta,META Ad 146 - Reels,all,Female,Tokyo,Japan,reels
+147,15,meta,META Ad 147 - Photo,all,Male,Tokyo,Japan,photo
+148,15,meta,META Ad 148 - Reels,25-34,Female,Kyoto,Japan,reels
+149,15,meta,META Ad 149 - Story,35-44,Male,Kyoto,Japan,story
+150,15,meta,META Ad 150 - Reels,25-34,Female,Tokyo,Japan,reels
+151,16,meta,META Ad 151 - Story,25-34,Male,Vancouver,Canada,story
+152,16,meta,META Ad 152 - Carousel,all,Female,Valencia,Spain,carousel
+153,16,meta,META Ad 153 - Reels,35-44,Male,Osaka,Japan,reels
+154,16,meta,META Ad 154 - Carousel,all,Male,Paris,France,carousel
+155,16,meta,META Ad 155 - Reels,35-44,Female,Berlin,Germany,reels
+156,16,meta,META Ad 156 - Carousel,55+,Male,Osaka,Japan,carousel
+157,16,meta,META Ad 157 - Reels,25-34,Male,All Regions,France,reels
+158,16,meta,META Ad 158 - Story,18-24,Female,Rome,Italy,story
+159,16,meta,META Ad 159 - Carousel,55+,Male,Paris,France,carousel
+160,16,meta,META Ad 160 - Story,18-24,Male,Sydney,Australia,story
+161,17,google,GOOGLE Ad 161 - Display,18-24,Female,Toronto,Canada,display
+162,17,google,GOOGLE Ad 162 - Shopping,18-24,Female,Osaka,Japan,shopping
+163,17,google,GOOGLE Ad 163 - Shopping,18-24,Male,All Regions,Pakistan,shopping
+164,17,google,GOOGLE Ad 164 - Video,18-24,Female,Montreal,Canada,video
+165,17,google,GOOGLE Ad 165 - Search,35-44,Male,Los Angeles,United States,search
+166,17,google,GOOGLE Ad 166 - Search,25-34,Female,Munich,Germany,search
+167,17,google,GOOGLE Ad 167 - Shopping,35-44,Female,Valencia,Spain,shopping
+168,17,google,GOOGLE Ad 168 - Search,18-24,Female,All Regions,France,search
+169,17,google,GOOGLE Ad 169 - Display,25-34,Male,Sydney,Australia,display
+170,17,google,GOOGLE Ad 170 - Shopping,35-44,Male,London,United Kingdom,shopping
+171,18,google,GOOGLE Ad 171 - Search,18-24,Male,Rome,Italy,search
+172,18,google,GOOGLE Ad 172 - Search,all,Female,Munich,Germany,search
+173,18,google,GOOGLE Ad 173 - Shopping,35-44,Female,Bangalore,India,shopping
+174,18,google,GOOGLE Ad 174 - Search,35-44,Female,Valencia,Spain,search
+175,18,google,GOOGLE Ad 175 - Search,25-34,Male,Montreal,Canada,search
+176,18,google,GOOGLE Ad 176 - Shopping,all,Male,Kolkata,India,shopping
+177,18,google,GOOGLE Ad 177 - Shopping,18-24,Male,All Regions,United States,shopping
+178,18,google,GOOGLE Ad 178 - Search,45-54,Female,Tokyo,Japan,search
+179,18,google,GOOGLE Ad 179 - Search,25-34,Male,Sydney,Australia,search
+180,18,google,GOOGLE Ad 180 - Search,25-34,Male,All Regions,Germany,search
+181,19,meta,META Ad 181 - Carousel,18-24,Male,Vancouver,Canada,carousel
+182,19,meta,META Ad 182 - Reels,25-34,Male,Mumbai,India,reels
+183,19,meta,META Ad 183 - Reels,25-34,Male,Lyon,France,reels
+184,19,meta,META Ad 184 - Photo,25-34,Male,Frankfurt,Germany,photo
+185,19,meta,META Ad 185 - Photo,25-34,Male,All Regions,France,photo
+186,19,meta,META Ad 186 - Story,55+,Male,Kolkata,India,story
+187,19,meta,META Ad 187 - Photo,25-34,Male,Rome,Italy,photo
+188,19,meta,META Ad 188 - Story,all,Male,All Regions,Germany,story
+189,19,meta,META Ad 189 - Carousel,25-34,Female,Osaka,Japan,carousel
+190,19,meta,META Ad 190 - Photo,45-54,Female,All Regions,India,photo
+191,20,meta,META Ad 191 - Reels,35-44,Female,All Regions,Germany,reels
+192,20,meta,META Ad 192 - Photo,all,Male,All Regions,France,photo
+193,20,meta,META Ad 193 - Photo,25-34,Male,Tokyo,Japan,photo
+194,20,meta,META Ad 194 - Photo,18-24,Female,All Regions,Australia,photo
+195,20,meta,META Ad 195 - Story,18-24,Female,Barcelona,Spain,story
+196,20,meta,META Ad 196 - Story,18-24,Female,All Regions,Australia,story
+197,20,meta,META Ad 197 - Carousel,all,Female,Tokyo,Japan,carousel
+198,20,meta,META Ad 198 - Reels,35-44,Female,All Regions,France,reels
+199,20,meta,META Ad 199 - Carousel,55+,Female,New York,United States,carousel
+200,20,meta,META Ad 200 - Carousel,35-44,Male,Brisbane,Australia,carousel
+201,21,meta,META Ad 201 - Story,25-34,Female,New York,United States,story
+202,21,meta,META Ad 202 - Reels,18-24,Female,Kyoto,Japan,reels
+203,21,meta,META Ad 203 - Photo,45-54,Male,Los Angeles,United States,photo
+204,21,meta,META Ad 204 - Photo,35-44,Male,Milan,Italy,photo
+205,21,meta,META Ad 205 - Photo,25-34,Female,Karachi,Pakistan,photo
+206,21,meta,META Ad 206 - Carousel,18-24,Male,All Regions,United States,carousel
+207,21,meta,META Ad 207 - Reels,35-44,Female,Houston,United States,reels
+208,21,meta,META Ad 208 - Story,25-34,Male,Paris,France,story
+209,21,meta,META Ad 209 - Carousel,45-54,Male,Barcelona,Spain,carousel
+210,21,meta,META Ad 210 - Carousel,all,Female,Lyon,France,carousel
+211,22,google,GOOGLE Ad 211 - Shopping,all,Female,All Regions,Italy,shopping
+212,22,google,GOOGLE Ad 212 - Search,25-34,Male,Faisalabad,Pakistan,search
+213,22,google,GOOGLE Ad 213 - Display,45-54,Male,Milan,Italy,display
+214,22,google,GOOGLE Ad 214 - Video,45-54,Male,Toronto,Canada,video
+215,22,google,GOOGLE Ad 215 - Display,25-34,Male,Munich,Germany,display
+216,22,google,GOOGLE Ad 216 - Shopping,35-44,Female,Vancouver,Canada,shopping
+217,22,google,GOOGLE Ad 217 - Search,55+,Male,Osaka,Japan,search
+218,22,google,GOOGLE Ad 218 - Shopping,all,Male,Mumbai,India,shopping
+219,22,google,GOOGLE Ad 219 - Display,25-34,Female,Karachi,Pakistan,display
+220,22,google,GOOGLE Ad 220 - Search,35-44,Female,Los Angeles,United States,search
+221,23,google,GOOGLE Ad 221 - Search,55+,Male,Toronto,Canada,search
+222,23,google,GOOGLE Ad 222 - Search,25-34,Male,Montreal,Canada,search
+223,23,google,GOOGLE Ad 223 - Shopping,55+,Female,All Regions,United Kingdom,shopping
+224,23,google,GOOGLE Ad 224 - Video,45-54,Female,Melbourne,Australia,video
+225,23,google,GOOGLE Ad 225 - Video,35-44,Male,Perth,Australia,video
+226,23,google,GOOGLE Ad 226 - Display,18-24,Female,Barcelona,Spain,display
+227,23,google,GOOGLE Ad 227 - Video,all,Female,Faisalabad,Pakistan,video
+228,23,google,GOOGLE Ad 228 - Display,35-44,Female,Faisalabad,Pakistan,display
+229,23,google,GOOGLE Ad 229 - Video,55+,Female,All Regions,Germany,video
+230,23,google,GOOGLE Ad 230 - Video,25-34,Male,All Regions,Pakistan,video
+231,24,meta,META Ad 231 - Story,18-24,Female,All Regions,France,story
+232,24,meta,META Ad 232 - Reels,55+,Female,All Regions,India,reels
+233,24,meta,META Ad 233 - Story,all,Male,Madrid,Spain,story
+234,24,meta,META Ad 234 - Photo,18-24,Female,All Regions,Pakistan,photo
+235,24,meta,META Ad 235 - Photo,35-44,Female,Lahore,Pakistan,photo
+236,24,meta,META Ad 236 - Photo,55+,Male,All Regions,Australia,photo
+237,24,meta,META Ad 237 - Reels,18-24,Male,All Regions,France,reels
+238,24,meta,META Ad 238 - Reels,55+,Female,Lahore,Pakistan,reels
+239,24,meta,META Ad 239 - Carousel,25-34,Male,Vancouver,Canada,carousel
+240,24,meta,META Ad 240 - Carousel,55+,Female,Melbourne,Australia,carousel
+241,25,google,GOOGLE Ad 241 - Display,55+,Female,Chicago,United States,display
+242,25,google,GOOGLE Ad 242 - Video,55+,Female,Toronto,Canada,video
+243,25,google,GOOGLE Ad 243 - Shopping,18-24,Male,All Regions,Australia,shopping
+244,25,google,GOOGLE Ad 244 - Search,25-34,Female,All Regions,United Kingdom,search
+245,25,google,GOOGLE Ad 245 - Display,18-24,Female,All Regions,Italy,display
+246,25,google,GOOGLE Ad 246 - Shopping,55+,Male,Frankfurt,Germany,shopping
+247,25,google,GOOGLE Ad 247 - Search,35-44,Male,Naples,Italy,search
+248,25,google,GOOGLE Ad 248 - Shopping,25-34,Female,Kyoto,Japan,shopping
+249,25,google,GOOGLE Ad 249 - Video,all,Female,All Regions,Italy,video
+250,25,google,GOOGLE Ad 250 - Video,all,Male,Valencia,Spain,video
+251,26,google,GOOGLE Ad 251 - Shopping,55+,Male,Kyoto,Japan,shopping
+252,26,google,GOOGLE Ad 252 - Video,45-54,Male,New York,United States,video
+253,26,google,GOOGLE Ad 253 - Shopping,all,Female,Osaka,Japan,shopping
+254,26,google,GOOGLE Ad 254 - Video,all,Male,Delhi,India,video
+255,26,google,GOOGLE Ad 255 - Video,35-44,Female,Kyoto,Japan,video
+256,26,google,GOOGLE Ad 256 - Shopping,18-24,Female,Lyon,France,shopping
+257,26,google,GOOGLE Ad 257 - Shopping,45-54,Female,All Regions,United Kingdom,shopping
+258,26,google,GOOGLE Ad 258 - Display,all,Female,All Regions,United Kingdom,display
+259,26,google,GOOGLE Ad 259 - Display,55+,Male,Vancouver,Canada,display
+260,26,google,GOOGLE Ad 260 - Search,45-54,Male,Marseille,France,search
+261,27,google,GOOGLE Ad 261 - Shopping,18-24,Male,Montreal,Canada,shopping
+262,27,google,GOOGLE Ad 262 - Video,all,Male,Lyon,France,video
+263,27,google,GOOGLE Ad 263 - Search,55+,Male,Frankfurt,Germany,search
+264,27,google,GOOGLE Ad 264 - Search,25-34,Female,Kolkata,India,search
+265,27,google,GOOGLE Ad 265 - Search,35-44,Female,Frankfurt,Germany,search
+266,27,google,GOOGLE Ad 266 - Display,18-24,Male,Kyoto,Japan,display
+267,27,google,GOOGLE Ad 267 - Video,all,Male,Birmingham,United Kingdom,video
+268,27,google,GOOGLE Ad 268 - Video,45-54,Female,Paris,France,video
+269,27,google,GOOGLE Ad 269 - Search,all,Female,Frankfurt,Germany,search
+270,27,google,GOOGLE Ad 270 - Shopping,18-24,Male,Valencia,Spain,shopping
+271,28,google,GOOGLE Ad 271 - Shopping,18-24,Female,London,United Kingdom,shopping
+272,28,google,GOOGLE Ad 272 - Search,55+,Male,Tokyo,Japan,search
+273,28,google,GOOGLE Ad 273 - Shopping,35-44,Male,Barcelona,Spain,shopping
+274,28,google,GOOGLE Ad 274 - Video,55+,Male,Rome,Italy,video
+275,28,google,GOOGLE Ad 275 - Video,45-54,Female,All Regions,Germany,video
+276,28,google,GOOGLE Ad 276 - Video,all,Female,Rome,Italy,video
+277,28,google,GOOGLE Ad 277 - Search,all,Male,Los Angeles,United States,search
+278,28,google,GOOGLE Ad 278 - Display,18-24,Male,Kolkata,India,display
+279,28,google,GOOGLE Ad 279 - Search,25-34,Male,Valencia,Spain,search
+280,28,google,GOOGLE Ad 280 - Search,45-54,Male,Paris,France,search
+281,29,google,GOOGLE Ad 281 - Display,all,Female,All Regions,France,display
+282,29,google,GOOGLE Ad 282 - Display,55+,Male,Bangalore,India,display
+283,29,google,GOOGLE Ad 283 - Shopping,all,Male,Barcelona,Spain,shopping
+284,29,google,GOOGLE Ad 284 - Video,45-54,Male,Valencia,Spain,video
+285,29,google,GOOGLE Ad 285 - Shopping,45-54,Male,New York,United States,shopping
+286,29,google,GOOGLE Ad 286 - Search,18-24,Male,Faisalabad,Pakistan,search
+287,29,google,GOOGLE Ad 287 - Shopping,35-44,Male,Birmingham,United Kingdom,shopping
+288,29,google,GOOGLE Ad 288 - Display,all,Female,Birmingham,United Kingdom,display
+289,29,google,GOOGLE Ad 289 - Display,18-24,Male,All Regions,Germany,display
+290,29,google,GOOGLE Ad 290 - Shopping,35-44,Female,Osaka,Japan,shopping
+291,30,meta,META Ad 291 - Story,18-24,Female,Faisalabad,Pakistan,story
+292,30,meta,META Ad 292 - Reels,18-24,Male,Melbourne,Australia,reels
+293,30,meta,META Ad 293 - Story,18-24,Male,Brisbane,Australia,story
+294,30,meta,META Ad 294 - Carousel,45-54,Female,Toronto,Canada,carousel
+295,30,meta,META Ad 295 - Reels,18-24,Female,Paris,France,reels
+296,30,meta,META Ad 296 - Carousel,35-44,Female,New York,United States,carousel
+297,30,meta,META Ad 297 - Reels,18-24,Male,All Regions,Germany,reels
+298,30,meta,META Ad 298 - Photo,35-44,Male,Madrid,Spain,photo
+299,30,meta,META Ad 299 - Reels,55+,Male,Perth,Australia,reels
+300,30,meta,META Ad 300 - Story,45-54,Female,Montreal,Canada,story
